@@ -8,16 +8,14 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
-    pageTitleSuffix: "",
+    pageTitle: "ERP Platform Docs",
+    pageTitleSuffix: " | Obsidian ERP",
     enableSPA: true,
     enablePopovers: true,
-    analytics: {
-      provider: "plausible",
-    },
-    locale: "en-US",
-    baseUrl: "quartz.jzhao.xyz",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    analytics: null,
+    locale: "ru-RU",
+    baseUrl: "nearbyErp.github.io/quartz-site",
+    ignorePatterns: ["private", ".obsidian", "_templates", ".claude"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
