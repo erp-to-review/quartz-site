@@ -32,7 +32,7 @@ jobs:
       - name: Checkout vault content
         uses: actions/checkout@v4
         with:
-          repository: nearbyErp/obsidian_erp
+          repository: erp-to-review/obsidian
           path: vault-content
           token: ${{ secrets.VAULT_PAT }}
 

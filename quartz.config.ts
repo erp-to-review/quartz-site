@@ -8,13 +8,13 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "ERP Platform Docs",
-    pageTitleSuffix: " | Obsidian ERP",
+    pageTitle: "ERP Platform — Review",
+    pageTitleSuffix: " | ERP to Review",
     enableSPA: true,
     enablePopovers: true,
     analytics: null,
     locale: "ru-RU",
-    baseUrl: "nearbyErp.github.io/quartz-site",
+    baseUrl: "erp-to-review.github.io/quartz-site",
     ignorePatterns: ["private", ".obsidian", "_templates", ".claude"],
     defaultDateType: "modified",
     theme: {
